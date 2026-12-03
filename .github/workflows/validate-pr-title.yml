@@ -1,6 +1,7 @@
 name: 'Validate PR Title'
 on:
   pull_request:
+    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
 
 jobs:
   validate-pr-title:
